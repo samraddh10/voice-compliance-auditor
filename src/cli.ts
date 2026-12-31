@@ -37,7 +37,7 @@ Commands:
                --input <path|->     calls to audit: JSONL (any extension but .json/.txt; "-" reads stdin),
                                     a .json file (a list of calls, or one), a .txt transcript ("Agent: …"
                                     lines), or a directory of such files. Other shapes are mapped by the
-                                    input adapter; see README "Input format"
+                                    input adapter; see docs/input-format.md
                --labels <file>      ground truth for --input (labels.jsonl format), to score the run
                --generate <n>       family A calls in the sample (default 2000)
                --held-out <n>       family B calls in the sample (default 2000; held out until the R1–R5 fixes)
