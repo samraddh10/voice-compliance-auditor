@@ -15,7 +15,8 @@
     "dev:web": "vite --config src/dashboard/web/vite.config.ts",
     "audit": "node --env-file-if-exists=.env dist/cli.js run",
     "bench": "node --env-file-if-exists=.env dist/cli.js bench",
-    "serve": "node --env-file-if-exists=.env dist/cli.js serve"
+    "serve": "node --env-file-if-exists=.env dist/cli.js serve",
+    "blind-test": "tsc && node scripts/blind-test.mjs"
   },
   "dependencies": {
     "zod": "4.6.6"
