@@ -4,7 +4,7 @@
 
 **Institution & Roll Identifier:** VIT-AP University | 23BCE8148
 
-**GitHub Repository Link:** https://github.com/samraddh10/Yubi_Project
+**GitHub Repository Link:** https://github.com/samraddh10/voice-compliance-auditor
 
 **Target Commit Hash:** `7dd01f1729d421874e1b38e0bd86b93a25a69c5a` (the next commit changes only this line)
 
@@ -17,7 +17,7 @@ A lender's AI voice agents make 100,000 calls a day under hard rules: disclose b
 3. Live, a P2/P3/P4/P7 breach raises an intervention on that turn.
 4. Ambiguous turns go to an optional LLM judge or a human.
 
-Trade-offs: deterministic monitors for hard rules (auditable, microseconds per turn); an LLM only where meaning matters. Fail closed: uncertainty costs reviewer time, never a missed breach.
+Trade-offs: deterministic monitors for hard rules (auditable, microseconds per turn); an LLM only where meaning matters. Fail closed: undecided turns and LLM failures go to review, never to PASS. Wording the auditor doesn't recognise can still pass: 262 of family D's 6,000 violating calls did (4.4%).
 
 ## 3. User Interface Design
 CLI summaries and accuracy tables; `make dashboard` serves a live React console with KPIs and evidence-highlighted transcripts.
